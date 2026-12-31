@@ -16,7 +16,7 @@ for(let i=0;i<24;i++)$('.brand svg').innerHTML+='<path transform="rotate('+i*15+
 icon($('#start'),Play,16);icon($('.actions .glass'),SlidersHorizontal)
 icon($('#prev'),ArrowLeft,20);icon($('#next'),ArrowRight,20);icon($('#full'),Maximize)
 icon($('#menu'),Menu);icon($('#close'),X);icon($('.hint'),MousePointerClick,19)
-const dialog=$('dialog'),names=['Putok ni Manoy','Super Manoy','Puppytok','Super Esmeringhoy']
+const dialog=$('dialog'),names=['Putok ni Manoy','Gintong Kalabog','Asulubong','Rosabog']
 let current=0,playing=false
 let game
 try{game=createGame()}catch(error){console.error(error)}
