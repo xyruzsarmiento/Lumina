@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070610">
+<title>Lumina — Sky in Bloom</title>
+
+</head>
+<body class="fpv">
+<div class="lake"></div><div class="sky"></div><div class="shade"></div>
+<canvas aria-label="Interactive fireworks sky"></canvas>
+<div id="stage">
+<div id="alpine"></div>
+<canvas id="world"></canvas>
+<div id="hand"><img src="./hand.webp" alt=""><div id="flame" hidden></div></div>
+</div>
+<button id="ignite"><kbd>E</kbd> Light fuse</button>
+<header>
+<button class="brand" id="home"><svg width="40" height="40" viewBox="-22 -22 44 44" aria-hidden="true"></svg>LUMINA</button>
+<nav><button class="active" id="experience">First person</button><button id="watch">Show mode</button><button data-panel="collection">Fireworks</button><button data-panel="settings">Customize</button></nav>
+<button id="sound" aria-pressed="false"><span class="wave"> <i></i><i></i><i></i><i></i><i></i></span><span>Sound off</span></button>
+<button id="menu" data-panel="mobile" aria-label="Menu"></button>
+</header>
+<main>
+<div class="label">Interactive fireworks</div>
+<h1>Sky in <em>Bloom</em></h1>
+<div class="actions"><button class="primary" id="start">Start show</button><button data-panel="settings" class="glass">Customize</button></div>
+</main>
+<footer>
+<div class="selector"><button class="circle" id="prev" aria-label="Previous firework"></button><button class="circle" id="next" aria-label="Next firework"></button><div><strong aria-live="polite"></strong><div class="steps"></div></div></div>
+<div class="hint">Click anywhere to launch</div>
+<div class="controls"><button id="stop" class="glass">End show</button><button class="circle" id="full" aria-label="Enter fullscreen"></button></div>
+</footer>
+<dialog><button id="close" aria-label="Close"></button>
+<section id="collection"><div class="label">Choose a style</div><h2>Fireworks</h2><div id="choices"></div></section>
+<section id="settings"><div class="label">Live effects</div><h2>Customize</h2>
+<label>Color<select id="color"><option value="">Original palette</option><option value="280">Violet</option><option value="335">Rose</option><option value="38">Champagne</option><option value="190">Ice blue</option></select></label>
+<label>Burst size<input id="size" type="range" min="50" max="150" value="100"></label>
+<label>Show pace<input id="pace" type="range" min="50" max="200" value="100"></label>
+<button class="primary" id="test">Launch preview</button></section>
+<section id="about"><div class="label">About Lumina</div><h2>Sky in Bloom</h2><p>In first person, click, tap or press E to light the fuse. The camera follows the rocket automatically. In show mode, paint the night over a mountain lake. Click or tap the sky to launch a firework, or start a continuous show and watch the sparks drift over the water.</p><p>Use the arrows to switch styles. Customize changes the color, size and pace of live fireworks. Turn on sound for the echoes.</p></section>
+<section id="mobile"><h2>Lumina</h2><button id="swap">Show mode</button><button data-panel="collection">Fireworks</button><button data-panel="settings">Customize</button><button data-panel="about">About</button></section>
+</dialog>
+<script type="module" src="./main.js"></script>
+</body></html>

@@ -1,0 +1,5 @@
+﻿node_modules/
+dist/
+*.png
+check.mjs
+smoke.mjs
