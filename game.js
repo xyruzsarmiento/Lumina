@@ -101,7 +101,7 @@ export function createGame(){
    c.rotate(Math.PI/12);c.beginPath();c.moveTo(0,40);c.lineTo(0,i%2?135:192);c.stroke()
    c.fillStyle='#fff1ae';c.beginPath();c.arc(0,i%2?164:220,7,0,7);c.fill()
   }
-  c.font='bold 67px Georgia';c.textAlign='center';c.fillText('LUMINA',0,340)
+  c.font='bold 58px Georgia';c.textAlign='center';c.fillText('PUTOK NI',0,303);c.fillText('MANOY',0,368)
  })
  mesh(rocket,new T.CylinderGeometry(.117,.117,.218,48,1,true,-.85,1.7),new T.MeshBasicMaterial({map:emblem,transparent:true}),0,1.225,0)
  const cord=new T.CatmullRomCurve3([V(.073,1.066,.075),V(.171,1.085,.081),V(.251,1.015,.09),V(.326,1.009,.1)])

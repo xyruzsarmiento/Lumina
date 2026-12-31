@@ -68,7 +68,7 @@ function draw(s,t){
   ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(s.origin,h*.84);ctx.stroke()
   glow(x,y,10,'#ffbb73',1);return
  }
- if(!s.lit){s.lit=true;if(enabled&&s.layer===1)boom()}
+ if(!s.lit){s.lit=true;if(s.layer===1)celebrateNewYear();if(enabled&&s.layer===1)boom()}
  const hue='hsl('+s.hue+' 95% 61%)'
  glow(s.x,s.y,s.radius*.94,hue,.28*Math.exp(-t*1.5))
  glow(s.x,s.y,60,'white',Math.exp(-t*7))
@@ -167,3 +167,15 @@ export function cue(kind){
  src.connect(filter).connect(gain).connect(ac.destination);src.start(t);src.stop(t+duration)
 }
 
+
+function celebrateNewYear(){
+ const greeting=document.getElementById('new-year')
+ if(greeting.getAnimations().length)return
+ const still=matchMedia('(prefers-reduced-motion: reduce)').matches
+ greeting.animate([
+  {opacity:0,transform:still?'none':'scale(.78)'},
+  {opacity:1,transform:'none',offset:.15},
+  {opacity:1,transform:'none',offset:.78},
+  {opacity:0,transform:still?'none':'translateY(-12px)'}
+ ],{duration:2700,easing:'ease-out'})
+}
